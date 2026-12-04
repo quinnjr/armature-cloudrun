@@ -13,6 +13,11 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 - Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
 
+### Removed
+
+- Dropped unused dependencies: `armature-core`, `armature-gcp`.
+- **Breaking:** removed the no-op feature `gcp-services`.
+
 ## [0.6.0] - 2026-10-29
 
 ### Changed
