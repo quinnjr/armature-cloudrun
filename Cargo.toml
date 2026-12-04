@@ -2,7 +2,7 @@
 name = "armature-cloudrun"
 version = "0.6.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-cloudrun"
@@ -12,11 +12,6 @@ keywords = ["cloudrun", "serverless", "gcp", "armature", "cloud"]
 categories = ["web-programming", "asynchronous"]
 
 [dependencies]
-# Armature core
-armature-core = { version = "0.12" }
-
-# GCP SDK (optional, for GCP service access)
-armature-gcp = { version = "0.3", optional = true }
 
 # Async runtime
 # "time" (per-check deadline in `health::HealthCheck::check`, accept-loop
@@ -65,5 +60,4 @@ tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "sync", "ti
 
 [features]
 default = []
-gcp-services = ["armature-gcp"]
 
